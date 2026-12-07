@@ -2,7 +2,7 @@
 
 Tugas Pemrograman Lanjut: Algoritma Sorting (Bubble Sort dan Selection Sort).
 
-Disusun oleh: **Ahmad Yazid Al Farisi**
+oleh: **Ahmad Yazid Al Farisi**
 
 ## Isi
 
